@@ -1,0 +1,30 @@
+# Use this to define local configurations for your project.
+# Any configuration defined here will override its global counterpart.
+# Global configurations are located in `C:\Users\kleid\AppData\Roaming\YGOFabrica\config.toml`.
+
+[gamedir.main]
+default=true
+path = '''/home/kleidi/bin/edopro'''
+[expansion.gala]
+default = true
+recipe = ['gala.toml']
+
+[picset.regular]
+mode = 'proxy'
+size = '256x'
+ext = 'png'
+artsize = 'cover'
+default = true
+field = true
+locale = 'en'
+
+[picset.hd]
+mode = 'proxy'
+locale = 'pt'
+year = 2020
+author = 'PIFACE'
+color-effect = '#ffffff'
+
+[picset.anime]
+mode = 'anime'
+locale = 'en'
