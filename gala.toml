@@ -14,30 +14,31 @@ setcode = 0xff1
 id = 10101021
 name = "Gala Gato"
 attribute = "dark"
-race = "Fairy"
+race = "fairy"
 type = "monster effect"
 atk = 950
 def = 950
 level = 2
-effect = '''When this card is Normal or Special Summoned; you can send one "Gala" card monster from your Deck or Extra Deck to the GY. You can banish one card from your hand or GY; target one monster on the field; that target gains 500 atk. you can only use each effect of "Gala Faak" once per turn'''
+effect = '''When this card is Normal or Special Summoned; you can send one "Gala" card monster from your Deck or Extra Deck to the GY. You can banish one card from your hand, field or GY; target one monster on the field; that target gains 500 ATK until the end of this turn. You can only use each effect of "Gala Faak" once per turn. You can not special summon monsters form your extra deck the turn you activate any of these effects, except synchro monsters.'''
 setcode = 0xff1
 
 [[card]]
 id = 10101022
 name = "Gala Boombo"
 attribute = "dark"
-race = "Fairy"
+race = "fairy"
 type = "monster effect"
 atk = 150
 def = 150
 level = 2
-effect = '''If you control a "Gala" card you can special summon this card from your hand. If this card is in you GY; banish this card; send one "Gala" card from your Deck or Extra Deck to your GY. You can only use each effect of "Gala Boom" once per turn. You can not special summon monsters form your extra deck the turn you activate any of these effects, except synchro monsters.'''
+effect = '''If you control a "Gala" card you can special summon this card from your hand.
+You can banish this card from your GY; send one "Gala" card from your Deck or Extra Deck to your GY. You can only use each effect of "Gala Boom" once per turn.'''
 setcode = 0xff1
 [[card]]
 id = 10101023
 name = "Gala Big Skill Issue"
 attribute = "dark"
-race = "Fairy"
+race = "fairy"
 type = "monster tuner effect"
 atk = 150
 def = 150
@@ -49,7 +50,7 @@ setcode = 0xff1
 id = 10101120
 name = "Gala White Bath"
 attribute = "dark"
-race = "Fairy"
+race = "fairy"
 type = "monster tuner synchro effect"
 atk = 1050
 def = 1050
@@ -61,7 +62,7 @@ setcode = 0xff1
 id = 10101121
 name = "Gala Kitty"
 attribute = "dark"
-race = "Fairy"
+race = "fairy"
 type = "monster synchro effect"
 atk = 2650
 def = 2650
@@ -73,13 +74,13 @@ setcode = 0xff1
 id = 10101122
 name = "Gala Divine"
 attribute = "dark"
-race = "Fairy"
+race = "fairy"
 type = "monster synchro effect"
 atk = 4050
 def = 4050
 level = 12
 effect = '''1 "Gala" + 1+ non-tuner monsters
-When this card is synchro summoned, banish all other cards on the field. Once per turn, during the stanby phase, ypu can banish one "Gala" card from you hand, field or GY: this card can not be targeted by your opponents card effects until the end of this turn. Once per turn (Quick Effect), banish one card from your hand, field or GY, apply one of the following effects:
+When this card is synchro summoned, banish all other cards on the field. Once per turn, during the standby phase, you can banish one "Gala" card from you hand, field or GY: this card can not be targeted by your opponents card effects until the end of this turn. Once per turn (Quick Effect), banish one card from your hand, field or GY, apply one of the following effects:
 • Destroy one card on the field.
 • Negate the effect of one face up card on the field.
 • Special summon one "Gala" monster from your GY or that is banished face-up.'''
@@ -88,7 +89,7 @@ setcode = 0xff1
 id = 10101123
 name = "Gala Big gurl"
 attribute = "dark"
-race = "Fairy"
+race = "fairy"
 type = "monster synchro effect"
 atk = 3050
 def = 3050
@@ -101,24 +102,34 @@ setcode = 0xff1
 id = 10101124
 name = "Gala Big Bouncy"
 attribute = "dark"
-race = "Fairy"
+race = "fairy"
 type = "monster synchro tuner effect"
 atk = 1650
 def = 1650
 level = 6
 effect = '''1 "Gala" + 1+ non-tuner monsters
-When this card is synchro summoned, you can add one "Gala" spell/trap card from your deck to your hand. You can target one "Gala" card in your GY, add it t our hand, and if you do, banish one card from your hand, field or GY. You can only use one effect of "Gala Big Bouncy" once per turn.'''
+When this card is synchro summoned, you can add one "Gala" card card from your deck to your hand. You can target one "Gala" card in your GY, add it t our hand, and if you do, banish one card from your hand, field or GY. If a "Gala" card was banished this turn (Quick Effect): you can banish this card from your GY; Special Summon one "Gala" monster from your GY or that is banished face-up. You can only use each effect of "Gala Big Bouncy" once per turn.'''
 setcode = 0xff1
 
 [[card]]
 id = 10101125
 name = "Gala Archer"
 attribute = "dark"
-race = "Fairy"
+race = "fairy"
 type = "monster synchro tuner effect"
 atk = 1350
 def = 1350
 level = 6
 effect = '''1 "Gala" + 1+ non-tuner monsters
-When this card is synchro summoned, you can banish one card from your hand, field or GY, special summon one "Gala" monster from your GY or that is banished face-up. You can only use this effect of "Gala Archer" once per turn.'''
+When this card is synchro summoned, you can banish one card from your hand, field or GY, special summon one "Gala" monster from your GY or that is banished face-up. During your opponent's Main Phase (Quick Effect): you can banish this card from your GY; Synchro Summon 1 "Gala" Synchro Monster using monsters you control. You can only use this effect of "Gala Archer" once per turn.'''
 setcode = 0xff1
+
+[[card]]
+id = 10101220
+name = "Gala and the Eternal Hell"
+type= "spell field"
+effect = '''Once per turn, when Synchro summoning a "Gala" monster, you can use you banished "Gala" monsters as synchro material, by shuffeling them back into the deck. Once per turn, you can banish once card from your hand, field or GY, apply one of these effects:
+• Banish one "Gala" card from your hand, deck, field or GY.
+• Return one banished "Gala" card to the GY.
+• Shuffle one banished "Gala" card into the deck.
+'''
