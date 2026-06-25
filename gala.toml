@@ -70,6 +70,7 @@ level = 8
 effect = '''1 "Gala" + 1+ non-tuner monsters
 Once per turn, when a card or effect is activated (Quick Effect): banish this card until the end of this turn, negate that activision, and if you do, return that card to the deck. You can only use this effect of "Gala Kitty" once per turn.'''
 setcode = 0xff1
+
 [[card]]
 id = 10101122
 name = "Gala Divine"
@@ -80,14 +81,14 @@ atk = 4050
 def = 4050
 level = 12
 effect = '''1 "Gala" + 1+ non-tuner monsters
-When this card is synchro summoned, banish all other cards on the field. Once per turn, during the standby phase, you can banish one "Gala" card from you hand, field or GY: this card can not be targeted by your opponents card effects until the end of this turn. Once per turn (Quick Effect), banish one card from your hand, field or GY, apply one of the following effects:
+When this card is special summoned, banish all other cards on the field. Once per turn, during the standby phase, you can banish one "Gala" card from you hand, field or GY: this card can not be targeted by your opponents card effects until the end of this turn. Once per turn (Quick Effect), banish one card from your hand, field or GY, apply one of the following effects:
 • Destroy one card on the field.
 • Negate the effect of one face up card on the field.
 • Special summon one "Gala" monster from your GY or that is banished face-up.'''
 setcode = 0xff1
 [[card]]
 id = 10101123
-name = "Gala Big gurl"
+name = "Gala Big Gurl"
 attribute = "dark"
 race = "fairy"
 type = "monster synchro effect"
@@ -116,20 +117,40 @@ id = 10101125
 name = "Gala Archer"
 attribute = "dark"
 race = "fairy"
-type = "monster synchro tuner effect"
+type = "monster synchro effect"
 atk = 1350
 def = 1350
 level = 6
 effect = '''1 "Gala" + 1+ non-tuner monsters
 When this card is synchro summoned, you can banish one card from your hand, field or GY, special summon one "Gala" monster from your GY or that is banished face-up. During your opponent's Main Phase (Quick Effect): you can banish this card from your GY; Synchro Summon 1 "Gala" Synchro Monster using monsters you control. You can only use this effect of "Gala Archer" once per turn.'''
 setcode = 0xff1
-
 [[card]]
-id = 10101220
-name = "Gala and the Eternal Hell"
-type= "spell field"
-effect = '''Once per turn, when Synchro summoning a "Gala" monster, you can use you banished "Gala" monsters as synchro material, by shuffeling them back into the deck. Once per turn, you can banish once card from your hand, field or GY, apply one of these effects:
-• Banish one "Gala" card from your hand, deck, field or GY.
-• Return one banished "Gala" card to the GY.
-• Shuffle one banished "Gala" card into the deck.
-'''
+id = 10101126
+name = "Gala Limbo"
+attribute = "dark"
+race = "fairy"
+type = "monster synchro effect"
+atk = 3450
+def = 3450
+level = 10
+effect = '''1 "Gala" + 1+ non-tuner monsters
+When this card is Synchro Summoned: you can Special Summon up to 2 banished Level 2 monsters.You can banish this card from your GY (Quick Effect): special summon 1 "Gala" synchro monster from your extra deck, but return it at the end phase of this turn, also you cannot Special Summon monsters from the Extra Deck for the rest of this turn, except Synchro Monsters. You can only use each effect of "Gala Limbo" once per turn.'''
+setcode = 0xff1
+[[card]]
+id = 10101127
+name = "Gala Third Wheel"
+attribute = "dark"
+race = "fairy"
+type = "monster synchro tuner effect"
+atk = 50
+def = 50
+level = 4
+effect = '''1 "Gala" + 1+ non-tuner monsters
+When this card is Synchro Summoned: you can add one "Gala" spell/trap card from your deck to your hand. If this card leaves the field because of an opponents card effect or is destroyed by battle, you can special summon one "Gala" synchro monster from you GY or fase-up banished. You can only use each effect of "Gala Third When" once per turn.'''
+setcode = 0xff1
+[[card]]
+id = 10101221
+name = "Gala Vessel"
+type = "trap"
+effect = '''Banish 1 "Gala" monster from your Deck or Extra Deck face-up; this card's effect becomes that monster's effect. You cannot Special Summon monsters from the Extra Deck the turn you activate this effect, except Synchro Monsters. You can only use the effect of "Gala Vessel" once per turn.'''
+setcode = 0xff1

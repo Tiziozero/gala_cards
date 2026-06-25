@@ -21,7 +21,7 @@ function s.initial_effect(c)
 	c:RegisterEffect(e)
     -- You can banish one card from your hand, field or GY; target one monster
     -- on the field; that target gains 500 ATK until the end of this turn.
-    -- You can only use each effect of "Gala Faak" once per turn
+    -- You can only use each effect of "Gala Gato" once per turn
     local e2=Effect.CreateEffect(c)
     -- e2:SetDescription(aux.Stringid(id,1))
     e2:SetCategory(CATEGORY_ATKCHANGE)
