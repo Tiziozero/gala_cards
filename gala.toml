@@ -152,5 +152,6 @@ setcode = 0xff1
 id = 10101221
 name = "Gala Vessel"
 type = "trap"
-effect = '''Banish 1 "Gala" monster from your Deck or Extra Deck face-up; this card's effect becomes that monster's effect. You cannot Special Summon monsters from the Extra Deck the turn you activate this effect, except Synchro Monsters. You can only use the effect of "Gala Vessel" once per turn.'''
+effect = '''When this card is activated: you can banish 1 "Gala" card from your hand or field; Synchro Summon 1 Synchro Monster using monsters from your field as material. You can only use the effect of "Gala Vessel" once per turn.'''
 setcode = 0xff1
+strings = ["", "Synchro Summon one \"Gala\" synchro monster?"]

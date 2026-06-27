@@ -25,7 +25,6 @@ function s.initial_effect(c)
 	e1:SetRange(LOCATION_MZONE)
 	e1:SetCountLimit(1,id)
 	e1:SetCost(s.cost)
-	e1:SetTarget(s.target)
 	e1:SetOperation(s.operation)
 	c:RegisterEffect(e1)
 end
@@ -34,7 +33,7 @@ end
 -- ATK scaling
 ------------------------------------------------
 function s.atkfilter(c)
-	return c:IsSetCard(0xff1) and c:IsRemoved()
+	return c:IsSetCard(0xff1)
 end
 
 function s.atkval(e,c)
@@ -61,45 +60,24 @@ function s.cost(e,tp,eg,ep,ev,re,r,rp,chk)
 end
 
 ------------------------------------------------
--- target: choose face-up cards up to ct
+-- doesn't target
 ------------------------------------------------
 function s.disfilter(c)
-	return c:IsFaceup() and c:IsNegatable()
+	return c:IsFaceup() -- and c:IsNegatable()
 end
 
-function s.target(e,tp,eg,ep,ev,re,r,rp,chk)
-	local ct=e:GetLabel()
-
-	if chk==0 then
-		return ct>0 and Duel.IsExistingMatchingCard(s.disfilter,tp,LOCATION_ONFIELD,LOCATION_ONFIELD,1,nil)
-	end
-
-	Duel.SetOperationInfo(0,CATEGORY_DISABLE,nil,ct,0,0)
-end
-
-------------------------------------------------
--- operation: negate up to ct cards
-------------------------------------------------
 function s.operation(e,tp,eg,ep,ev,re,r,rp)
-	local ct=e:GetLabel()
-	if ct<=0 then return end
-
-	Duel.Hint(HINT_SELECTMSG,tp,HINTMSG_FACEUP)
-	local g=Duel.SelectMatchingCard(tp,s.disfilter,tp,LOCATION_ONFIELD,LOCATION_ONFIELD,1,ct,nil)
-
-	for tc in aux.Next(g) do
-		if tc:IsFaceup() and tc:IsRelateToEffect(e) then
-			Duel.NegateRelatedChain(tc,RESET_TURN_SET)
-
-			local e1=Effect.CreateEffect(e:GetHandler())
-			e1:SetType(EFFECT_TYPE_SINGLE)
-			e1:SetCode(EFFECT_DISABLE)
-			e1:SetReset(RESET_EVENT+RESETS_STANDARD+RESET_PHASE+PHASE_END)
-			tc:RegisterEffect(e1)
-
-			local e2=e1:Clone()
-			e2:SetCode(EFFECT_DISABLE_EFFECT)
-			tc:RegisterEffect(e2)
-		end
-	end
+    local ct=e:GetLabel()
+    if ct<=0 then return end
+    Duel.Hint(HINT_SELECTMSG,tp,HINTMSG_FACEUP)
+    local g=Duel.SelectMatchingCard(tp,s.disfilter,tp,LOCATION_ONFIELD,LOCATION_ONFIELD,1,ct,nil)
+    for tc in aux.Next(g) do
+        if tc:IsFaceup() then
+            local e1=Effect.CreateEffect(e:GetHandler())
+            e1:SetType(EFFECT_TYPE_SINGLE)
+            e1:SetCode(EFFECT_DISABLE_EFFECT)
+            e1:SetReset(RESET_EVENT+RESETS_STANDARD+RESET_PHASE+PHASE_END)
+            tc:RegisterEffect(e1)
+        end
+    end
 end
